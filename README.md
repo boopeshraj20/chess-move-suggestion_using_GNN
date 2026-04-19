@@ -1,1 +1,0 @@
-# chess-move-suggestion-using_GNN
